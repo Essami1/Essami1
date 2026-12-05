@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hey%2C+I'm+Mohammed+Essami+%F0%9F%91%8B;Software+Engineer+from+Morocco" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Hey%2C+I'm+Mohammed+Essami+%F0%9F%91%8B;Senior+Backend+Engineer+%40+Caisse+Manager" alt="Typing SVG" />
 
 <br/>
 
-**Full-Stack Software Engineer at [Charlie](https://usecharlie.ai)**
+**Senior Backend Engineer at [Caisse Manager](https://caissemanager.com)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Essami-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-essami-6433a7200/)
 [![GitHub](https://img.shields.io/badge/GitHub-Essami1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Essami1)
@@ -18,11 +18,12 @@
 ```yaml
 name: Mohammed Essami
 location: Mohammédia, Morocco
-role: Full-Stack Software Engineer @ Charlie
+role: Senior Backend Engineer @ Caisse Manager
 education: Software Engineer — Ecole Marocaine des Sciences de l'Ingénieur
 ```
 
-▹ Building **Charlie** — a Shopify app for omnichannel retail & order management
+▹ Building the backend of **Caisse Manager** — point-of-sale for restaurants, cafés and shops in Morocco
+▹ Built **Charlie** — a Shopify app for omnichannel retail & order management
 ▹ Designed MILP-based routing algorithms for logistics optimization at **Akwa Group**
 ▹ Built an AI-powered IntelliJ plugin for automated unit testing at **Xelops Technology**
 ▹ Engineering degree from **EMSI** (Ecole Marocaine des Sciences de l'Ingénieur)
@@ -85,6 +86,7 @@ education: Software Engineer — Ecole Marocaine des Sciences de l'Ingénieur
 
 | Company | Role | What I Built |
 |---------|------|-------------|
+| **Caisse Manager** | Senior Backend Engineer | Backend of a point-of-sale platform for restaurants, cafés and shops in Morocco — TypeScript, Node.js, PostgreSQL |
 | **Charlie** | Full-Stack Software Engineer | Multi-location order routing & POS extensions — React, TypeScript, Rust, Cloudflare Workers |
 | **Akwa Group** | Full-Stack Developer | OptiFuel — MILP routing algorithm for truck order assignments, GraphHopper API, Odoo 17 |
 | **Xelops Technology** | Full-Stack Developer | AI-powered IntelliJ plugin for automated unit test generation |
@@ -94,7 +96,7 @@ education: Software Engineer — Ecole Marocaine des Sciences de l'Ingénieur
 
 <div align="center">
 
-**Let's connect — I'm open to new opportunities!**
+**Let's connect!**
 
 [![LinkedIn](https://img.shields.io/badge/-Mohammed_Essami-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammed-essami-6433a7200/)
 
